@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-07T09:18:40.777Z",
+  "generatedAt": "2026-12-14T15:06:16.792Z",
   "sampleDates": [
-    "2026-12-14",
-    "2026-12-17"
+    "2026-12-22",
+    "2026-12-25"
   ],
-  "medianPrice": 8300,
+  "medianPrice": 7825,
   "summary": {
     "total": 45,
-    "healthy": 35,
-    "review": 10,
+    "healthy": 33,
+    "review": 12,
     "remove": 0,
-    "anyAvailability": 37
+    "anyAvailability": 38
   },
   "removeCandidates": [],
   "reviewCandidates": [
@@ -28,6 +28,24 @@
       "avgPrice": null,
       "flags": [
         "サンプル全日で空室なし"
+      ],
+      "removeCandidate": false,
+      "reviewCandidate": true
+    },
+    {
+      "id": 15,
+      "name": "犬山温泉 旬樹庵 八勝閣みづのを",
+      "hotelNo": "5306",
+      "zone": "30",
+      "category": "onsen",
+      "rakutenUrl": "https://travel.rakuten.co.jp/HOTEL/5306/5306.html",
+      "liveName": "犬山温泉　旬樹庵　八勝閣みづのを",
+      "availableCount": 2,
+      "sampleCount": 2,
+      "minPrice": 24200,
+      "avgPrice": 24200,
+      "flags": [
+        "異常高(中央値×3超)"
       ],
       "removeCandidate": false,
       "reviewCandidate": true
@@ -78,8 +96,8 @@
       "liveName": "ホテルインディゴ犬山有楽苑　ｂｙ　ＩＨＧ",
       "availableCount": 2,
       "sampleCount": 2,
-      "minPrice": 33000,
-      "avgPrice": 35500,
+      "minPrice": 30000,
+      "avgPrice": 35000,
       "flags": [
         "高額(1泊3万円以上)",
         "異常高(中央値×3超)"
@@ -112,13 +130,13 @@
       "zone": "30",
       "category": "minpaku",
       "rakutenUrl": "https://travel.rakuten.co.jp/HOTEL/194210/194210.html",
-      "liveName": null,
-      "availableCount": 0,
+      "liveName": "游月庵／民泊",
+      "availableCount": 2,
       "sampleCount": 2,
-      "minPrice": null,
-      "avgPrice": null,
+      "minPrice": 29000,
+      "avgPrice": 36250,
       "flags": [
-        "サンプル全日で空室なし"
+        "異常高(中央値×3超)"
       ],
       "removeCandidate": false,
       "reviewCandidate": true
@@ -134,7 +152,7 @@
       "availableCount": 2,
       "sampleCount": 2,
       "minPrice": 69000,
-      "avgPrice": 69000,
+      "avgPrice": 78500,
       "flags": [
         "高額(1泊3万円以上)",
         "異常高(中央値×3超)"
@@ -179,6 +197,24 @@
       "reviewCandidate": true
     },
     {
+      "id": 48,
+      "name": "長良川温泉 十八楼",
+      "hotelNo": "2979",
+      "zone": "50",
+      "category": "onsen",
+      "rakutenUrl": "https://travel.rakuten.co.jp/HOTEL/2979/2979.html",
+      "liveName": "長良川温泉　十八楼",
+      "availableCount": 2,
+      "sampleCount": 2,
+      "minPrice": 24200,
+      "avgPrice": 24200,
+      "flags": [
+        "異常高(中央値×3超)"
+      ],
+      "removeCandidate": false,
+      "reviewCandidate": true
+    },
+    {
       "id": 52,
       "name": "シティーホテル セキ",
       "hotelNo": "38981",
@@ -209,7 +245,7 @@
       "availableCount": 2,
       "sampleCount": 2,
       "minPrice": 8600,
-      "avgPrice": 8600,
+      "avgPrice": 10900,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -224,8 +260,8 @@
       "liveName": "ホテルミュースタイル犬山エクスペリエンス",
       "availableCount": 2,
       "sampleCount": 2,
-      "minPrice": 9000,
-      "avgPrice": 10125,
+      "minPrice": 9450,
+      "avgPrice": 9900,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -272,7 +308,7 @@
       "liveName": "犬山館",
       "availableCount": 2,
       "sampleCount": 2,
-      "minPrice": 6100,
+      "minPrice": 5700,
       "avgPrice": 6100,
       "flags": [],
       "removeCandidate": false,
@@ -288,8 +324,8 @@
       "liveName": "犬山ミヤコホテル",
       "availableCount": 2,
       "sampleCount": 2,
-      "minPrice": 8300,
-      "avgPrice": 8750,
+      "minPrice": 8000,
+      "avgPrice": 8150,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -304,24 +340,8 @@
       "liveName": "ＨＯＴＥＬ　Ｒ９　Ｔｈｅ　Ｙａｒｄ　美濃加茂",
       "availableCount": 2,
       "sampleCount": 2,
-      "minPrice": 7700,
-      "avgPrice": 8050,
-      "flags": [],
-      "removeCandidate": false,
-      "reviewCandidate": false
-    },
-    {
-      "id": 15,
-      "name": "犬山温泉 旬樹庵 八勝閣みづのを",
-      "hotelNo": "5306",
-      "zone": "30",
-      "category": "onsen",
-      "rakutenUrl": "https://travel.rakuten.co.jp/HOTEL/5306/5306.html",
-      "liveName": "犬山温泉　旬樹庵　八勝閣みづのを",
-      "availableCount": 2,
-      "sampleCount": 2,
-      "minPrice": 24200,
-      "avgPrice": 24200,
+      "minPrice": 6000,
+      "avgPrice": 7200,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -334,10 +354,10 @@
       "category": "business",
       "rakutenUrl": "https://travel.rakuten.co.jp/HOTEL/188318/188318.html",
       "liveName": "ビジネスホテル　ニューたじま",
-      "availableCount": 1,
+      "availableCount": 2,
       "sampleCount": 2,
       "minPrice": 5605,
-      "avgPrice": 5605,
+      "avgPrice": 6080,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -352,8 +372,8 @@
       "liveName": "ＡＢホテル各務原",
       "availableCount": 2,
       "sampleCount": 2,
-      "minPrice": 9400,
-      "avgPrice": 10300,
+      "minPrice": 6400,
+      "avgPrice": 8100,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -366,7 +386,7 @@
       "category": "business",
       "rakutenUrl": "https://travel.rakuten.co.jp/HOTEL/8697/8697.html",
       "liveName": "ビジネスホテル観月",
-      "availableCount": 1,
+      "availableCount": 2,
       "sampleCount": 2,
       "minPrice": 5000,
       "avgPrice": 5000,
@@ -430,7 +450,7 @@
       "category": "minpaku",
       "rakutenUrl": "https://travel.rakuten.co.jp/HOTEL/169420/169420.html",
       "liveName": "犬山モダンルーム　＾",
-      "availableCount": 2,
+      "availableCount": 1,
       "sampleCount": 2,
       "minPrice": 6937,
       "avgPrice": 6937,
@@ -449,7 +469,7 @@
       "availableCount": 2,
       "sampleCount": 2,
       "minPrice": 6960,
-      "avgPrice": 6960,
+      "avgPrice": 13920,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -480,8 +500,8 @@
       "liveName": "ホテルルートイン岐南－国道２１号－",
       "availableCount": 2,
       "sampleCount": 2,
-      "minPrice": 8950,
-      "avgPrice": 9025,
+      "minPrice": 8600,
+      "avgPrice": 9450,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -496,8 +516,8 @@
       "liveName": "ＡＢホテル関",
       "availableCount": 2,
       "sampleCount": 2,
-      "minPrice": 9200,
-      "avgPrice": 14800,
+      "minPrice": 6400,
+      "avgPrice": 9500,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -512,8 +532,8 @@
       "liveName": "ＡＢホテル可児",
       "availableCount": 2,
       "sampleCount": 2,
-      "minPrice": 12400,
-      "avgPrice": 12600,
+      "minPrice": 7800,
+      "avgPrice": 8800,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -528,8 +548,8 @@
       "liveName": "ホテルルートイン可児",
       "availableCount": 2,
       "sampleCount": 2,
-      "minPrice": 9100,
-      "avgPrice": 10600,
+      "minPrice": 8800,
+      "avgPrice": 9150,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -544,8 +564,8 @@
       "liveName": "パークホテル可児",
       "availableCount": 2,
       "sampleCount": 2,
-      "minPrice": 8221,
-      "avgPrice": 8585,
+      "minPrice": 6142,
+      "avgPrice": 6402,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -560,8 +580,8 @@
       "liveName": "ホテルシンセリティ　可児（旧：ホテルシンセリティ）",
       "availableCount": 2,
       "sampleCount": 2,
-      "minPrice": 7125,
-      "avgPrice": 7885,
+      "minPrice": 6175,
+      "avgPrice": 6175,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -576,8 +596,8 @@
       "liveName": "ホテルルートイン美濃加茂",
       "availableCount": 2,
       "sampleCount": 2,
-      "minPrice": 9450,
-      "avgPrice": 9450,
+      "minPrice": 9100,
+      "avgPrice": 9375,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -593,7 +613,7 @@
       "availableCount": 2,
       "sampleCount": 2,
       "minPrice": 14157,
-      "avgPrice": 14157,
+      "avgPrice": 14702,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -608,8 +628,8 @@
       "liveName": "シティホテル美濃加茂",
       "availableCount": 2,
       "sampleCount": 2,
-      "minPrice": 8310,
-      "avgPrice": 15095,
+      "minPrice": 6248,
+      "avgPrice": 6639,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -624,8 +644,8 @@
       "liveName": "天然温泉　金華の湯　ドーミーイン岐阜駅前（ドーミーイン・御宿野乃　ホテルズグループ）",
       "availableCount": 2,
       "sampleCount": 2,
-      "minPrice": 12070,
-      "avgPrice": 14370,
+      "minPrice": 11500,
+      "avgPrice": 11500,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -641,7 +661,7 @@
       "availableCount": 2,
       "sampleCount": 2,
       "minPrice": 9970,
-      "avgPrice": 10685,
+      "avgPrice": 10445,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -656,8 +676,8 @@
       "liveName": "ＡＢホテル岐阜",
       "availableCount": 2,
       "sampleCount": 2,
-      "minPrice": 7000,
-      "avgPrice": 7100,
+      "minPrice": 8200,
+      "avgPrice": 9200,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -673,7 +693,7 @@
       "availableCount": 2,
       "sampleCount": 2,
       "minPrice": 7500,
-      "avgPrice": 7850,
+      "avgPrice": 7500,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -688,24 +708,8 @@
       "liveName": "岐阜ワシントンホテルプラザ",
       "availableCount": 2,
       "sampleCount": 2,
-      "minPrice": 6000,
-      "avgPrice": 6700,
-      "flags": [],
-      "removeCandidate": false,
-      "reviewCandidate": false
-    },
-    {
-      "id": 48,
-      "name": "長良川温泉 十八楼",
-      "hotelNo": "2979",
-      "zone": "50",
-      "category": "onsen",
-      "rakutenUrl": "https://travel.rakuten.co.jp/HOTEL/2979/2979.html",
-      "liveName": "長良川温泉　十八楼",
-      "availableCount": 2,
-      "sampleCount": 2,
-      "minPrice": 24200,
-      "avgPrice": 24200,
+      "minPrice": 6200,
+      "avgPrice": 6500,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -721,7 +725,7 @@
       "availableCount": 2,
       "sampleCount": 2,
       "minPrice": 6600,
-      "avgPrice": 6600,
+      "avgPrice": 7150,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -736,8 +740,8 @@
       "liveName": "都ホテル　岐阜長良川",
       "availableCount": 2,
       "sampleCount": 2,
-      "minPrice": 10500,
-      "avgPrice": 10500,
+      "minPrice": 9800,
+      "avgPrice": 12025,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
@@ -752,8 +756,8 @@
       "liveName": "ホテル　ルートイン関",
       "availableCount": 2,
       "sampleCount": 2,
-      "minPrice": 8850,
-      "avgPrice": 9125,
+      "minPrice": 8350,
+      "avgPrice": 8350,
       "flags": [],
       "removeCandidate": false,
       "reviewCandidate": false
